@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 537,
+  "next_seq": 544,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7139,6 +7139,98 @@
       "stars": 10,
       "date_found": "2026-11-15",
       "seq": 536
+    },
+    {
+      "id": "Pixel Atlas-20261116",
+      "repo": "polang233/pixel-atlas",
+      "name": "Pixel Atlas",
+      "url": "https://github.com/polang233/pixel-atlas",
+      "description": "Explorable map of 1.4M pixel-art sprites at 16\u00d716; a searchable asset library for pixel art reference and reuse.",
+      "tags": [
+        "data-viz",
+        "creative-coding"
+      ],
+      "stars": 21,
+      "date_found": "2026-11-16",
+      "seq": 537
+    },
+    {
+      "id": "Wildfire Calendar-20261116",
+      "repo": "romiisromie/wildfire-calendar",
+      "name": "Wildfire Calendar",
+      "url": "https://github.com/romiisromie/wildfire-calendar",
+      "description": "NASA Space Apps 2026: 25-year (2000-2025) MODIS + VIIRS wildfire heatmaps with anomalies and trust labels; Streamlit app.",
+      "tags": [
+        "data-viz"
+      ],
+      "stars": 6,
+      "date_found": "2026-11-16",
+      "seq": 538
+    },
+    {
+      "id": "ASCII Animals Extension-20261116",
+      "repo": "Pawan-webdeveloper/Ascii-Animals-extension",
+      "name": "ASCII Animals Extension",
+      "url": "https://github.com/Pawan-webdeveloper/Ascii-Animals-extension",
+      "description": "Calm, animated Chrome new tab page with interactive pixel and ASCII animals (koi, butterflies, jellyfish, frogs); Manifest V3, no tracking.",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 21,
+      "date_found": "2026-11-16",
+      "seq": 539
+    },
+    {
+      "id": "Glyphform-20261116",
+      "repo": "JDhruv14/glyphform",
+      "name": "Glyphform",
+      "url": "https://github.com/JDhruv14/glyphform",
+      "description": "Convert photos into living 3D figures drawn entirely in colored ASCII letters; TypeScript, three.js, WebGL.",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 5,
+      "date_found": "2026-11-16",
+      "seq": 540
+    },
+    {
+      "id": "Code-First Cartoon Studio-20261116",
+      "repo": "DuongVuIT/video-short-animation",
+      "name": "Code-First Cartoon Studio",
+      "url": "https://github.com/DuongVuIT/video-short-animation",
+      "description": "Code-first cartoon video: 2D characters in painted 3D worlds with Remotion + three.js, local TTS with word timing, synthesized music, parallel GPU rendering.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 14,
+      "date_found": "2026-11-16",
+      "seq": 541
+    },
+    {
+      "id": "Pin2Pin-20261116",
+      "repo": "ajayb5034-hue/pin2-pin",
+      "name": "Pin2Pin",
+      "url": "https://github.com/ajayb5034-hue/pin2-pin",
+      "description": "Local-first AI operations dashboard: set up specialist agents, schedule work, track tasks, review deliverables; runs on your machine with local database.",
+      "tags": [
+        "agent-practice"
+      ],
+      "stars": 7,
+      "date_found": "2026-11-16",
+      "seq": 542
+    },
+    {
+      "id": "Agent Android-20261116",
+      "repo": "DanTagege/agent-android",
+      "name": "Agent Android",
+      "url": "https://github.com/DanTagege/agent-android",
+      "description": "Give AI coding agents eyes and hands on Android: structured UI snapshots over adb, tap/input/swipe commands, self-healing errors, MCP-native.",
+      "tags": [
+        "agent-practice"
+      ],
+      "stars": 1,
+      "date_found": "2026-11-16",
+      "seq": 543
     }
   ]
 }
