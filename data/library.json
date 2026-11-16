@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 534,
+  "next_seq": 537,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7100,6 +7100,45 @@
       "stars": 1,
       "date_found": "2026-11-14",
       "seq": 533
+    },
+    {
+      "id": "AxurePR Generator-20261115",
+      "repo": "karlmoriaty/AxurePR-return-rp",
+      "name": "AxurePR Generator",
+      "url": "https://github.com/karlmoriaty/AxurePR-return-rp",
+      "description": "AI-native Axure RP 9/11 prototype generator from screenshots, briefs or source into editable .rp files",
+      "tags": [
+        "design-visual"
+      ],
+      "stars": 5,
+      "date_found": "2026-11-15",
+      "seq": 534
+    },
+    {
+      "id": "ASCII Life Engine-20261115",
+      "repo": "howdeploy/ascii-life-engine",
+      "name": "ASCII Life Engine",
+      "url": "https://github.com/howdeploy/ascii-life-engine",
+      "description": "Single-file ASCII animation engine for websites, apps and TV screens, built for AI coding agents",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 8,
+      "date_found": "2026-11-15",
+      "seq": 535
+    },
+    {
+      "id": "Trend Detective-20261115",
+      "repo": "TheBaronessHotel/trend-detective",
+      "name": "Trend Detective",
+      "url": "https://github.com/TheBaronessHotel/trend-detective",
+      "description": "Fetch NASA Earth data for any variable and location, remove seasons, test trends and explain in plain words",
+      "tags": [
+        "data-viz"
+      ],
+      "stars": 10,
+      "date_found": "2026-11-15",
+      "seq": 536
     }
   ]
 }
