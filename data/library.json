@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 544,
+  "next_seq": 550,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7231,6 +7231,88 @@
       "stars": 1,
       "date_found": "2026-11-16",
       "seq": 543
+    },
+    {
+      "id": "100x Engineer Skill-20261128",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "name": "100x Engineer Skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 1166,
+      "date_found": "2026-11-28",
+      "seq": 544
+    },
+    {
+      "id": "Shrink Anything-20261128",
+      "repo": "EL4CTEO/shrink-anything",
+      "name": "Shrink Anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 402,
+      "date_found": "2026-11-28",
+      "seq": 545
+    },
+    {
+      "id": "Guizang MAGI-2 Skill-20261128",
+      "repo": "op7418/guizang-magi2-skill",
+      "name": "Guizang MAGI-2 Skill",
+      "url": "https://github.com/op7418/guizang-magi2-skill",
+      "description": "\u6b78\u85cf MAGI-2 Skill\uff1a\u6253\u901a Video to Code\uff08\u89c6\u9891\u8f6c\u4e00\u955c\u5230\u5e95\u4ea4\u4e92\u7f51\u9875\uff09\u4e0e Code to Video\uff08\u4ee3\u7801\u52a8\u4f5c\u9884\u6f14\u63a7\u5236 AI \u89c6\u9891\uff09\u7684 Agent Skill\uff0c\u5185\u7f6e MAGI-2 \u63d0\u793a\u8bcd\u4f18\u5316\u4e0e LibTV MCP \u4fee\u590d\u3002AI Agent Skill for Antigravity, Claude Code & Codex.",
+      "tags": [
+        "creative-coding",
+        "video-motion"
+      ],
+      "stars": 83,
+      "date_found": "2026-11-28",
+      "seq": 546
+    },
+    {
+      "id": "Sketch-20261128",
+      "repo": "yuruyurau/sketch",
+      "name": "Sketch",
+      "url": "https://github.com/yuruyurau/sketch",
+      "description": "A CLI tool for managing and editing p5.js sketches",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 50,
+      "date_found": "2026-11-28",
+      "seq": 547
+    },
+    {
+      "id": "ASCII Art-20261128",
+      "repo": "edwardjones7/ascii-art",
+      "name": "ASCII Art",
+      "url": "https://github.com/edwardjones7/ascii-art",
+      "description": "Animated 3D ASCII art in Python. Free pieces to run, plus the Code Art Pack for making your own.",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 24,
+      "date_found": "2026-11-28",
+      "seq": 548
+    },
+    {
+      "id": "Windward-20261128",
+      "repo": "jordanz00/Windward",
+      "name": "Windward",
+      "url": "https://github.com/jordanz00/Windward",
+      "description": "Procedural tropical island in the browser (WebGPU). Volumetric clouds, cinematic spaces, living ocean & score \u2014 one HTML file, no assets.",
+      "tags": [
+        "creative-coding",
+        "video-motion"
+      ],
+      "stars": 16,
+      "date_found": "2026-11-28",
+      "seq": 549
     }
   ]
 }
