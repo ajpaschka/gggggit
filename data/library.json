@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 550,
+  "next_seq": 571,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7313,6 +7313,300 @@
       "stars": 16,
       "date_found": "2026-11-28",
       "seq": 549
+    },
+    {
+      "id": "Open-source Higgsfield & LibTV alternative-20261220",
+      "repo": "nexu-io/opentv",
+      "name": "Open-source Higgsfield & LibTV alternative",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "200+ viral short drama & motion comic templates with 1-click remixable workflows, built for 20+ coding agents with $0 local & 1/10-cost models",
+      "tags": [
+        "ai-agents",
+        "video-motion"
+      ],
+      "stars": 1661,
+      "date_found": "2026-12-20",
+      "seq": 550
+    },
+    {
+      "id": "3D modeling, lighting and path tracing for AI agents-20261220",
+      "repo": "Bndrwe/bob",
+      "name": "3D modeling, lighting and path tracing for AI agents",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "One 1.08 MB file, no dependencies, for 3D modeling, lighting and path tracing for AI agents",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 1659,
+      "date_found": "2026-12-20",
+      "seq": 551
+    },
+    {
+      "id": "Wish-driven coding for production-grade products-20261220",
+      "repo": "A7s-AI/a7s-builder",
+      "name": "Wish-driven coding for production-grade products",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "description": "Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 684,
+      "date_found": "2026-12-20",
+      "seq": 552
+    },
+    {
+      "id": "World of Oldcraft: The Broken Sky-20261220",
+      "repo": "witnesstodark/broken-sky",
+      "name": "World of Oldcraft: The Broken Sky",
+      "url": "https://github.com/witnesstodark/broken-sky",
+      "description": "An online MMO in Unreal Engine 5.9, built with AI agents, play it, take it apart, build on it",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 244,
+      "date_found": "2026-12-20",
+      "seq": 553
+    },
+    {
+      "id": "Practical game development skills and guidelines for AI coding agents-20261220",
+      "repo": "ndragun92/gamedev-craft",
+      "name": "Practical game development skills and guidelines for AI coding agents",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "description": "Lessons from building and shipping real games, compatible with Claude Code, Codex and other AI agents",
+      "tags": [
+        "ai-agents",
+        "creative-coding"
+      ],
+      "stars": 239,
+      "date_found": "2026-12-20",
+      "seq": 554
+    },
+    {
+      "id": "\u5f20\u6eda\u6eda\u5f00\u6e90\u7684 AI \u6559\u5b66\u89c6\u9891\u300a\u5f20\u6eda\u6eda\u7684 AI \u6280\u80fd\u6811\u300b-20261220",
+      "repo": "zarockfat/zhanggungun-ai-course",
+      "name": "\u5f20\u6eda\u6eda\u5f00\u6e90\u7684 AI \u6559\u5b66\u89c6\u9891\u300a\u5f20\u6eda\u6eda\u7684 AI \u6280\u80fd\u6811\u300b",
+      "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+      "description": "107 free Chinese animation lessons on AI, prompts, knowledge bases, automation, intelligent agents and programming",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 91,
+      "date_found": "2026-12-20",
+      "seq": 555
+    },
+    {
+      "id": "Every free AI in one place-20261220",
+      "repo": "yanstd888/awesome-free-ai",
+      "name": "Every free AI in one place",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "description": "Free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits, each entry shows limits, catch and source",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 64,
+      "date_found": "2026-12-20",
+      "seq": 556
+    },
+    {
+      "id": "A structured 6-month roadmap to go from Zero to AI Engineer-20261220",
+      "repo": "JawherKl/ai-engineer-roadmap",
+      "name": "A structured 6-month roadmap to go from Zero to AI Engineer",
+      "url": "https://github.com/JawherKl/ai-engineer-roadmap",
+      "description": "Structured 6-month roadmap, notes, code implementations, and capstone projects to go from Zero to AI Engineer (Foundations \u2192 ML \u2192 Deep Learning \u2192 LLMs \u2192 MLOps \u2192 Production)",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 15,
+      "date_found": "2026-12-20",
+      "seq": 557
+    },
+    {
+      "id": "Review your work with your personal dictionary-20261220",
+      "repo": "popotang/ime-know-you",
+      "name": "Review your work with your personal dictionary",
+      "url": "https://github.com/popotang/ime-know-you",
+      "description": "AI skill for Sogou, Microsoft, Baidu and QQ Pinyin that helps you explore familiar tasks and overlooked topics",
+      "tags": [
+        "agent-practice",
+        "design-visual"
+      ],
+      "stars": 53,
+      "date_found": "2026-12-20",
+      "seq": 558
+    },
+    {
+      "id": "Terragen 4 Creative-20261220",
+      "repo": "Zeynepm696/terragen-4-creative",
+      "name": "Terragen 4 Creative",
+      "url": "https://github.com/Zeynepm696/terragen-4-creative",
+      "description": "Procedural landscape and atmosphere rendering for the Windows desktop; terrain displacement, cloud layers and path-traced lighting",
+      "tags": [
+        "creative-coding",
+        "design-visual"
+      ],
+      "stars": 392,
+      "date_found": "2026-12-20",
+      "seq": 559
+    },
+    {
+      "id": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into editable artwork-20261220",
+      "repo": "Correr-Zhou/code2image-master",
+      "name": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into editable artwork",
+      "url": "https://github.com/Correr-Zhou/code2image-master",
+      "description": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into editable artwork",
+      "tags": [
+        "creative-coding",
+        "agent-practice"
+      ],
+      "stars": 91,
+      "date_found": "2026-12-20",
+      "seq": 560
+    },
+    {
+      "id": "GitSteam \u00b7 \u770b\u6f14\u793a\uff0c\u53d1\u73b0 GitHub \u4e0a\u7684\u521b\u610f\u9879\u76ee-20261220",
+      "repo": "jordanxjason08-ironman/GitSteam",
+      "name": "GitSteam \u00b7 \u770b\u6f14\u793a\uff0c\u53d1\u73b0 GitHub \u4e0a\u7684\u521b\u610f\u9879\u76ee",
+      "url": "https://github.com/jordanxjason08-ironman/GitSteam",
+      "description": "Discover creative GitHub projects through demos, guides and official downloads",
+      "tags": [
+        "agent-practice",
+        "video-motion"
+      ],
+      "stars": 8,
+      "date_found": "2026-12-20",
+      "seq": 561
+    },
+    {
+      "id": "AI-native creative studio for Google Antigravity-20261220",
+      "repo": "ZSeven-W/craft-flow",
+      "name": "AI-native creative studio for Google Antigravity",
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "description": "Use your Google Flow credits to generate images and videos without an API key or Chrome extension, edit layers, SVG text and timelines locally, Lyria 4 music in preview",
+      "tags": [
+        "video-motion",
+        "agent-practice"
+      ],
+      "stars": 417,
+      "date_found": "2026-12-20",
+      "seq": 562
+    },
+    {
+      "id": "Reallusion's Cartoon Animator 5 Pipeline-20261220",
+      "repo": "GuptaAminata/cartoon-animator-5-pipeline",
+      "name": "Reallusion's Cartoon Animator 5 Pipeline",
+      "url": "https://github.com/GuptaAminata/cartoon-animator-5-pipeline",
+      "description": "Reallusion's Cartoon Animator 5 Pipeline packages the studio's 2D animation suite for Windows production workflows, with sprite-based character rigging and motion capture import for team pipelines",
+      "tags": [
+        "video-motion",
+        "creative-coding"
+      ],
+      "stars": 395,
+      "date_found": "2026-12-20",
+      "seq": 563
+    },
+    {
+      "id": "Interactive Video Replay in Real Time-20261220",
+      "repo": "fanegg/NanoRelive",
+      "name": "Interactive Video Replay in Real Time",
+      "url": "https://github.com/fanegg/NanoRelive",
+      "description": "Interactive Video Replay in Real Time",
+      "tags": [
+        "video-motion",
+        "agent-practice"
+      ],
+      "stars": 25,
+      "date_found": "2026-12-20",
+      "seq": 564
+    },
+    {
+      "id": "Fast, offline, zero-dependency CLI & local UI-20261220",
+      "repo": "PerseusArkouda/katopsis",
+      "name": "Fast, offline, zero-dependency CLI & local UI",
+      "url": "https://github.com/PerseusArkouda/katopsis",
+      "description": "Fast, offline, zero-dependency CLI & local UI that maps any codebase into a token-budgeted AI_CODEBASE_MAP.md for AI coding agents",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 6,
+      "date_found": "2026-12-20",
+      "seq": 565
+    },
+    {
+      "id": "Analyzes your AI chat history-20261220",
+      "repo": "nmayp/onism",
+      "name": "Analyzes your AI chat history",
+      "url": "https://github.com/nmayp/onism",
+      "description": "Analyzes your AI chat history and tells you whether to keep paying for frontier models, run your own (and fine-tune it if needed), or mix both, and which tasks go where",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 6,
+      "date_found": "2026-12-20",
+      "seq": 566
+    },
+    {
+      "id": "Your files, ready for any AI-20261220",
+      "repo": "abdullahhassan5147-ops/foldmark-studio",
+      "name": "Your files, ready for any AI",
+      "url": "https://github.com/abdullahhassan5147-ops/foldmark-studio",
+      "description": "Local-first, cited, token-budgeted context packages. Rust core, CLI, MCP, Android. Nothing leaves your machine",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 2,
+      "date_found": "2026-12-20",
+      "seq": 567
+    },
+    {
+      "id": "A cross-platform MCP server-20261220",
+      "repo": "marioarce/scoped-shell",
+      "name": "A cross-platform MCP server",
+      "url": "https://github.com/marioarce/scoped-shell",
+      "description": "A cross-platform MCP server that restricts AI agents to running only allowlisted shell commands within specific folders (macOS Terminal, Windows CMD & PowerShell)",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 2,
+      "date_found": "2026-12-20",
+      "seq": 568
+    },
+    {
+      "id": "A curated collection of high-quality frontend prompts-20261220",
+      "repo": "ohmiler/awesome-frontend-prompts",
+      "name": "A curated collection of high-quality frontend prompts",
+      "url": "https://github.com/ohmiler/awesome-frontend-prompts",
+      "description": "A curated collection of high-quality frontend prompts for AI coding agents. Build stunning websites, creative interfaces, interactive experiences, and modern web applications",
+      "tags": [
+        "creative-coding",
+        "agent-practice"
+      ],
+      "stars": 44,
+      "date_found": "2026-12-20",
+      "seq": 569
+    },
+    {
+      "id": "Art styles for coding agents-20261220",
+      "repo": "kevintngo/inkloop",
+      "name": "Art styles for coding agents",
+      "url": "https://github.com/kevintngo/inkloop",
+      "description": "Art styles for coding agents. Rune \u00b7 Medieval Storybook",
+      "tags": [
+        "creative-coding",
+        "agent-practice"
+      ],
+      "stars": 37,
+      "date_found": "2026-12-20",
+      "seq": 570
     }
   ]
 }
