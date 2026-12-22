@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 581,
+  "next_seq": 586,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7741,6 +7741,74 @@
       "stars": 177,
       "date_found": "2026-12-21",
       "seq": 580
+    },
+    {
+      "id": "t3code-20261222",
+      "repo": "bharinosha/t3code",
+      "name": "t3code",
+      "url": "https://github.com/bharinosha/t3code",
+      "description": "t3code: control Claude Code / Codex from your phone or any computer \u2014 cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 393,
+      "date_found": "2026-12-22",
+      "seq": 581
+    },
+    {
+      "id": "orca-20261222",
+      "repo": "khang99kl/orca",
+      "name": "orca",
+      "url": "https://github.com/khang99kl/orca",
+      "description": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 392,
+      "date_found": "2026-12-22",
+      "seq": 582
+    },
+    {
+      "id": "HachiMic-20261222",
+      "repo": "Hajimi0721owo/HachiMic",
+      "name": "HachiMic",
+      "url": "https://github.com/Hajimi0721owo/HachiMic",
+      "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 170,
+      "date_found": "2026-12-22",
+      "seq": 583
+    },
+    {
+      "id": "project-blueprint-20261222",
+      "repo": "ZeeMaicee/project-blueprint",
+      "name": "project-blueprint",
+      "url": "https://github.com/ZeeMaicee/project-blueprint",
+      "description": "Project Blueprint \u2014 portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 118,
+      "date_found": "2026-12-22",
+      "seq": 584
+    },
+    {
+      "id": "CreativeWorkshop-for-Agents-20261222",
+      "repo": "imagine-art/CreativeWorkshop-for-Agents",
+      "name": "CreativeWorkshop-for-Agents",
+      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+      "description": "Every graphics & creative tool on Earth in one free, offline AI toolbox for Claude, designers & developers. Photo, video, audio, 3D, SVG, PDF & fonts.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 38,
+      "date_found": "2026-12-22",
+      "seq": 585
     }
   ]
 }
