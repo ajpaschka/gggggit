@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 571,
+  "next_seq": 581,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7607,6 +7607,140 @@
       "stars": 37,
       "date_found": "2026-12-20",
       "seq": 570
+    },
+    {
+      "id": "pretrain-index-20261221",
+      "repo": "Sudhendra/pretrain-index",
+      "name": "pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 1657,
+      "date_found": "2026-12-21",
+      "seq": 571
+    },
+    {
+      "id": "clip-studio-tabmate-20261221",
+      "repo": "High-old-link/clip-studio-tabmate",
+      "name": "clip-studio-tabmate",
+      "url": "https://github.com/High-old-link/clip-studio-tabmate",
+      "description": "For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to hardware buttons.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 398,
+      "date_found": "2026-12-21",
+      "seq": 572
+    },
+    {
+      "id": "SparkDiffusion-20261221",
+      "repo": "AlibabaResearch/SparkDiffusion",
+      "name": "SparkDiffusion",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "description": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA \u00d7 CrossDistill \u00d7 FP8, up to 265\u00d7 on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX",
+      "tags": [
+        "ai-agents",
+        "video-motion"
+      ],
+      "stars": 394,
+      "date_found": "2026-12-21",
+      "seq": 573
+    },
+    {
+      "id": "OpenSkydive-20261221",
+      "repo": "Mars-CRM-Agent/OpenSkydive",
+      "name": "OpenSkydive",
+      "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+      "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 251,
+      "date_found": "2026-12-21",
+      "seq": 574
+    },
+    {
+      "id": "freedive-20261221",
+      "repo": "LarryWg/freedive",
+      "name": "freedive",
+      "url": "https://github.com/LarryWg/freedive",
+      "description": "An open-source Skydive alternative for Android.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 247,
+      "date_found": "2026-12-21",
+      "seq": 575
+    },
+    {
+      "id": "iris-20261221",
+      "repo": "JLSteenwyk/iris",
+      "name": "iris",
+      "url": "https://github.com/JLSteenwyk/iris",
+      "description": "Iris \u00b7 The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, an",
+      "tags": [
+        "data-viz"
+      ],
+      "stars": 240,
+      "date_found": "2026-12-21",
+      "seq": 576
+    },
+    {
+      "id": "stocks-agent-20261221",
+      "repo": "yyexee/stocks-agent",
+      "name": "stocks-agent",
+      "url": "https://github.com/yyexee/stocks-agent",
+      "description": "stocks agent \u2014 a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 199,
+      "date_found": "2026-12-21",
+      "seq": 577
+    },
+    {
+      "id": "sculta-rattle-20261221",
+      "repo": "ShuaixinHuang/sculta-rattle",
+      "name": "sculta-rattle",
+      "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 196,
+      "date_found": "2026-12-21",
+      "seq": 578
+    },
+    {
+      "id": "NanoSkydive-20261221",
+      "repo": "TianyuCodings/NanoSkydive",
+      "name": "NanoSkydive",
+      "url": "https://github.com/TianyuCodings/NanoSkydive",
+      "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 182,
+      "date_found": "2026-12-21",
+      "seq": 579
+    },
+    {
+      "id": "creator-distill-20261221",
+      "repo": "n4wmachine/creator-distill",
+      "name": "creator-distill",
+      "url": "https://github.com/n4wmachine/creator-distill",
+      "description": "Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 177,
+      "date_found": "2026-12-21",
+      "seq": 580
     }
   ]
 }
