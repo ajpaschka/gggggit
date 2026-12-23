@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 586,
+  "next_seq": 592,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7809,6 +7809,86 @@
       "stars": 38,
       "date_found": "2026-12-22",
       "seq": 585
+    },
+    {
+      "id": "piratecontextprotocol-20261223",
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "name": "piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 273,
+      "date_found": "2026-12-23",
+      "seq": 586
+    },
+    {
+      "id": "skillblock-20261223",
+      "repo": "chen9965/skillblock",
+      "name": "skillblock",
+      "url": "https://github.com/chen9965/skillblock",
+      "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. \u8ba9\u4f60\u6b63\u5728\u7528\u7684 Agent \u68c0\u67e5\u7b2c\u4e09\u65b9 Skills\uff0c\u5b9a\u4f4d\u5e76\u6e05\u7406\u8f6f",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 250,
+      "date_found": "2026-12-23",
+      "seq": 587
+    },
+    {
+      "id": "diffusers.js-20261223",
+      "repo": "zhu-j-faceonlive/diffusers.js",
+      "name": "diffusers.js",
+      "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+      "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 235,
+      "date_found": "2026-12-23",
+      "seq": 588
+    },
+    {
+      "id": "sculta-20261223",
+      "repo": "bharinosha/sculta",
+      "name": "sculta",
+      "url": "https://github.com/bharinosha/sculta",
+      "description": "sculta is a 1.2 MB pure-Rust 3D modeling engine built for AI agents: scene API, headless rendering path, no heavy dependency chain, MIT licensed.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 198,
+      "date_found": "2026-12-23",
+      "seq": 589
+    },
+    {
+      "id": "Vidu-S3-20261223",
+      "repo": "zhu-j-faceonlive/Vidu-S3",
+      "name": "Vidu-S3",
+      "url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+      "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 180,
+      "date_found": "2026-12-23",
+      "seq": 590
+    },
+    {
+      "id": "irogasane-20261223",
+      "repo": "ozgurdesign/irogasane",
+      "name": "irogasane",
+      "url": "https://github.com/ozgurdesign/irogasane",
+      "description": "A native Mac app for building colour palettes from one colour.",
+      "tags": [
+        "design-visual"
+      ],
+      "stars": 175,
+      "date_found": "2026-12-23",
+      "seq": 591
     }
   ]
 }
