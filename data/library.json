@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 592,
+  "next_seq": 599,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7889,6 +7889,99 @@
       "stars": 175,
       "date_found": "2026-12-23",
       "seq": 591
+    },
+    {
+      "id": "gemini-web-bridge-20261224",
+      "repo": "TKY-27/gemini-web-bridge",
+      "name": "gemini-web-bridge",
+      "url": "https://github.com/TKY-27/gemini-web-bridge",
+      "description": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 159,
+      "date_found": "2026-12-24",
+      "seq": 592
+    },
+    {
+      "id": "claude-jailbreak-20261224",
+      "repo": "valvo2999/claude-jailbreak",
+      "name": "claude-jailbreak",
+      "url": "https://github.com/valvo2999/claude-jailbreak",
+      "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 129,
+      "date_found": "2026-12-24",
+      "seq": 593
+    },
+    {
+      "id": "multi-model-cheat-codes-20261224",
+      "repo": "51bodila/multi-model-cheat-codes",
+      "name": "multi-model-cheat-codes",
+      "url": "https://github.com/51bodila/multi-model-cheat-codes",
+      "description": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 115,
+      "date_found": "2026-12-24",
+      "seq": 594
+    },
+    {
+      "id": "make-mcp-20261224",
+      "repo": "Ilhamyildiz62/make-mcp",
+      "name": "make-mcp",
+      "url": "https://github.com/Ilhamyildiz62/make-mcp",
+      "description": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 114,
+      "date_found": "2026-12-24",
+      "seq": 595
+    },
+    {
+      "id": "Ui_Nexus_Agent-20261224",
+      "repo": "khangvicky/Ui_Nexus_Agent",
+      "name": "Ui_Nexus_Agent",
+      "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+      "description": "Let Claude Code, Codex and Antigravity chats on one Windows PC message each other by chat title \u2014 delivered instantly, even mid-task. No mouse control, one-command install.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 113,
+      "date_found": "2026-12-24",
+      "seq": 596
+    },
+    {
+      "id": "valhalla-space-modulator-20261224",
+      "repo": "pillai35/valhalla-space-modulator",
+      "name": "valhalla-space-modulator",
+      "url": "https://github.com/pillai35/valhalla-space-modulator",
+      "description": "For audio engineers designing modulation effects, Valhalla Space Modulator is the plugin that builds flanger and chorus tones from a single modulated delay line.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 108,
+      "date_found": "2026-12-24",
+      "seq": 597
+    },
+    {
+      "id": "text-generation-webui-20261224",
+      "repo": "bumorales/text-generation-webui",
+      "name": "text-generation-webui",
+      "url": "https://github.com/bumorales/text-generation-webui",
+      "description": "Text Generation Webui; local LLM inference and chat interface for Windows; load GGUF, GPTQ and EXL2 models, run characters and LoRA fine-tunes, expose an OpenAI-compatible API.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 105,
+      "date_found": "2026-12-24",
+      "seq": 598
     }
   ]
 }
