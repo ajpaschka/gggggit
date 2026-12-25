@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 599,
+  "next_seq": 605,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -7982,6 +7982,86 @@
       "stars": 105,
       "date_found": "2026-12-24",
       "seq": 598
+    },
+    {
+      "id": "LokoSpace-AI-Desktop-20261225",
+      "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "name": "LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deploym",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 1318,
+      "date_found": "2026-12-25",
+      "seq": 599
+    },
+    {
+      "id": "native-kit-20261225",
+      "repo": "danielwh2/native-kit",
+      "name": "native-kit",
+      "url": "https://github.com/danielwh2/native-kit",
+      "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 302,
+      "date_found": "2026-12-25",
+      "seq": 600
+    },
+    {
+      "id": "agentaudit-20261225",
+      "repo": "abdelrahmanwesamgad/agentaudit",
+      "name": "agentaudit",
+      "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+      "description": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 249,
+      "date_found": "2026-12-25",
+      "seq": 601
+    },
+    {
+      "id": "t3-openbot-20261225",
+      "repo": "MateuszJuszczyk/t3-openbot",
+      "name": "t3-openbot",
+      "url": "https://github.com/MateuszJuszczyk/t3-openbot",
+      "description": "Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 117,
+      "date_found": "2026-12-25",
+      "seq": 602
+    },
+    {
+      "id": "xiyouji-20261225",
+      "repo": "book-into-code/xiyouji",
+      "name": "xiyouji",
+      "url": "https://github.com/book-into-code/xiyouji",
+      "description": "\u7528 Rust \u91cd\u5199\u300a\u897f\u6e38\u8bb0\u300b\uff5c\u9010\u56de\u53ef\u8bfb\u3001\u9010\u5e55\u53ef\u6267\u884c\u7684\u4e2d\u6587\u7ae0\u56de\u5c0f\u8bf4",
+      "tags": [
+        "data-viz"
+      ],
+      "stars": 97,
+      "date_found": "2026-12-25",
+      "seq": 603
+    },
+    {
+      "id": "krita-ai-diffusion-plugin-20261225",
+      "repo": "doomcliffsunkist54/krita-ai-diffusion-plugin",
+      "name": "krita-ai-diffusion-plugin",
+      "url": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin",
+      "description": "Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching, inpainting, outpainting, and upscaling. Digital artists an",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 87,
+      "date_found": "2026-12-25",
+      "seq": 604
     }
   ]
 }
