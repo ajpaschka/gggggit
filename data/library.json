@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 605,
+  "next_seq": 612,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8062,6 +8062,99 @@
       "stars": 87,
       "date_found": "2026-12-25",
       "seq": 604
+    },
+    {
+      "id": "t3os-20261226",
+      "repo": "pingdotgg/t3os",
+      "name": "t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 968,
+      "date_found": "2026-12-26",
+      "seq": 605
+    },
+    {
+      "id": "dormer-20261226",
+      "repo": "danielwh2/dormer",
+      "name": "dormer",
+      "url": "https://github.com/danielwh2/dormer",
+      "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 420,
+      "date_found": "2026-12-26",
+      "seq": 606
+    },
+    {
+      "id": "rust-studio-20261226",
+      "repo": "rammcodes/rust-studio",
+      "name": "rust-studio",
+      "url": "https://github.com/rammcodes/rust-studio",
+      "description": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 186,
+      "date_found": "2026-12-26",
+      "seq": 607
+    },
+    {
+      "id": "originpro-fajamir-20261226",
+      "repo": "filipjunczyk6-cmd/originpro-fajamir",
+      "name": "originpro-fajamir",
+      "url": "https://github.com/filipjunczyk6-cmd/originpro-fajamir",
+      "description": "OriginPro Fajamir fits multiple peaks and replays saved analysis templates across files.",
+      "tags": [
+        "data-viz"
+      ],
+      "stars": 133,
+      "date_found": "2026-12-26",
+      "seq": 608
+    },
+    {
+      "id": "ninjaone-mcp-katalan-20261226",
+      "repo": "dilmithjone/ninjaone-mcp-katalan",
+      "name": "ninjaone-mcp-katalan",
+      "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
+      "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 132,
+      "date_found": "2026-12-26",
+      "seq": 609
+    },
+    {
+      "id": "illustrate-20261226",
+      "repo": "boraiks/illustrate",
+      "name": "illustrate",
+      "url": "https://github.com/boraiks/illustrate",
+      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 130,
+      "date_found": "2026-12-26",
+      "seq": 610
+    },
+    {
+      "id": "osm-20261226",
+      "repo": "Limbo0x01/osm",
+      "name": "osm",
+      "url": "https://github.com/Limbo0x01/osm",
+      "description": "AI bug bounty agent for your terminal (bugbounty, pentesting, CTF). Does recon, hunts for bugs and proves IDOR, XSS and SSRF with real evidence. Sandboxed, stays in scope, any model: Claude, GPT, Gemi",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 126,
+      "date_found": "2026-12-26",
+      "seq": 611
     }
   ]
 }
