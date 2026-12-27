@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 612,
+  "next_seq": 616,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8155,6 +8155,60 @@
       "stars": 126,
       "date_found": "2026-12-26",
       "seq": 611
+    },
+    {
+      "id": "open-maker-20261227",
+      "repo": "afterlight-engineering/open-maker",
+      "name": "open-maker",
+      "url": "https://github.com/afterlight-engineering/open-maker",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 178,
+      "date_found": "2026-12-27",
+      "seq": 612
+    },
+    {
+      "id": "senpai-academy-20261227",
+      "repo": "MatinSenPai/senpai-academy",
+      "name": "senpai-academy",
+      "url": "https://github.com/MatinSenPai/senpai-academy",
+      "description": "Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 175,
+      "date_found": "2026-12-27",
+      "seq": 613
+    },
+    {
+      "id": "OpenPersonGS-20261227",
+      "repo": "justianbuilds/OpenPersonGS",
+      "name": "OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 174,
+      "date_found": "2026-12-27",
+      "seq": 614
+    },
+    {
+      "id": "live-weights-20261227",
+      "repo": "Aero-by-AI/live-weights",
+      "name": "live-weights",
+      "url": "https://github.com/Aero-by-AI/live-weights",
+      "description": "Live weight editor for a running local LLM, and a harness for the model to study and edit itself. No training.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 149,
+      "date_found": "2026-12-27",
+      "seq": 615
     }
   ]
 }
