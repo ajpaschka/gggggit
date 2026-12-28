@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 616,
+  "next_seq": 621,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8209,6 +8209,72 @@
       "stars": 149,
       "date_found": "2026-12-27",
       "seq": 615
+    },
+    {
+      "id": "bungee-20261228",
+      "repo": "sherwinvishesh/bungee",
+      "name": "bungee",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 346,
+      "date_found": "2026-12-28",
+      "seq": 616
+    },
+    {
+      "id": "nobody-20261228",
+      "repo": "EddizEge/nobody",
+      "name": "nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 240,
+      "date_found": "2026-12-28",
+      "seq": 617
+    },
+    {
+      "id": "agent-browser-20261228",
+      "repo": "zeeekh35k/agent-browser",
+      "name": "agent-browser",
+      "url": "https://github.com/zeeekh35k/agent-browser",
+      "description": "What is agent-browser?",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 207,
+      "date_found": "2026-12-28",
+      "seq": 618
+    },
+    {
+      "id": "anthropics-skills-20261228",
+      "repo": "binkljinokef/anthropics-skills",
+      "name": "anthropics-skills",
+      "url": "https://github.com/binkljinokef/anthropics-skills",
+      "description": "What are Agent Skills?",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 207,
+      "date_found": "2026-12-28",
+      "seq": 619
+    },
+    {
+      "id": "bloodmotion-20261228",
+      "repo": "bikinmotion/bloodmotion",
+      "name": "bloodmotion",
+      "url": "https://github.com/bikinmotion/bloodmotion",
+      "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 150,
+      "date_found": "2026-12-28",
+      "seq": 620
     }
   ]
 }
