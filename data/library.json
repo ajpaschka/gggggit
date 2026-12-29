@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 621,
+  "next_seq": 624,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8275,6 +8275,46 @@
       "stars": 150,
       "date_found": "2026-12-28",
       "seq": 620
+    },
+    {
+      "id": "PixRenderer-20261229",
+      "repo": "Enderfga/PixRenderer",
+      "name": "PixRenderer",
+      "url": "https://github.com/Enderfga/PixRenderer",
+      "description": "VAE-free streaming generative reference rendering",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 307,
+      "date_found": "2026-12-29",
+      "seq": 621
+    },
+    {
+      "id": "3d-animator-lite-20261229",
+      "repo": "codesiddhant/3d-animator-lite",
+      "name": "3d-animator-lite",
+      "url": "https://github.com/codesiddhant/3d-animator-lite",
+      "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clou",
+      "tags": [
+        "creative-coding",
+        "video-motion"
+      ],
+      "stars": 124,
+      "date_found": "2026-12-29",
+      "seq": 622
+    },
+    {
+      "id": "antigravity-skills-20261229",
+      "repo": "8toy/antigravity-skills",
+      "name": "antigravity-skills",
+      "url": "https://github.com/8toy/antigravity-skills",
+      "description": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 123,
+      "date_found": "2026-12-29",
+      "seq": 623
     }
   ]
 }
