@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 624,
+  "next_seq": 632,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8315,6 +8315,113 @@
       "stars": 123,
       "date_found": "2026-12-29",
       "seq": 623
+    },
+    {
+      "id": "gflow4ai-20261230",
+      "repo": "andrew-babo/gflow4ai",
+      "name": "gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 2101,
+      "date_found": "2026-12-30",
+      "seq": 624
+    },
+    {
+      "id": "prompt-gallery-20261230",
+      "repo": "lukaizj/prompt-gallery",
+      "name": "prompt-gallery",
+      "url": "https://github.com/lukaizj/prompt-gallery",
+      "description": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories \u2014 searchable zero-login static gallery & open data | AI \u56fe\u50cf\u63d0\u793a\u8bcd\u5728\u7ebf\u753b\u5eca",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 347,
+      "date_found": "2026-12-30",
+      "seq": 625
+    },
+    {
+      "id": "claudus-20261230",
+      "repo": "HHAKOBIAN/claudus",
+      "name": "claudus",
+      "url": "https://github.com/HHAKOBIAN/claudus",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 310,
+      "date_found": "2026-12-30",
+      "seq": 626
+    },
+    {
+      "id": "TokenPulse-20261230",
+      "repo": "elsyegvirre/TokenPulse",
+      "name": "TokenPulse",
+      "url": "https://github.com/elsyegvirre/TokenPulse",
+      "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 232,
+      "date_found": "2026-12-30",
+      "seq": 627
+    },
+    {
+      "id": "garage-20261230",
+      "repo": "iprotsiuk/garage",
+      "name": "garage",
+      "url": "https://github.com/iprotsiuk/garage",
+      "description": "3D repair guides for any car, built and run by AI agents. 2005 Mazda MX-5 Miata (Mazdaspeed, NB): 24 jobs such as timing belt, water pump, brake fluid, power window, door locks, soft top. 2013 Chevrol",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 194,
+      "date_found": "2026-12-30",
+      "seq": 628
+    },
+    {
+      "id": "OpenHeyGen-20261230",
+      "repo": "imagine-art/OpenHeyGen",
+      "name": "OpenHeyGen",
+      "url": "https://github.com/imagine-art/OpenHeyGen",
+      "description": "Open-source HeyGen alternative for presenter videos. Turn scripts and recordings into editable scenes, talking avatars and captioned videos. Export in your browser or connect local models and API keys",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 43,
+      "date_found": "2026-12-30",
+      "seq": 629
+    },
+    {
+      "id": "anything-anywhere-20261230",
+      "repo": "sarpstar/anything-anywhere",
+      "name": "anything-anywhere",
+      "url": "https://github.com/sarpstar/anything-anywhere",
+      "description": "A four minute animated film drawn entirely by code. JavaScript and WebGL2, written by Claude Opus 5.6. No video model, no image generator, no graphics library.",
+      "tags": [
+        "creative-coding"
+      ],
+      "stars": 33,
+      "date_found": "2026-12-30",
+      "seq": 630
+    },
+    {
+      "id": "my-lucky-charm-20261230",
+      "repo": "VarshithaY/my-lucky-charm",
+      "name": "my-lucky-charm",
+      "url": "https://github.com/VarshithaY/my-lucky-charm",
+      "description": "An AI-powered, dialogue-free Christmas short film connecting two strangers across five decades through one thrifted sweater, exploring memory, belonging and human connection.",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 32,
+      "date_found": "2026-12-30",
+      "seq": 631
     }
   ]
 }
