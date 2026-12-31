@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 632,
+  "next_seq": 637,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8422,6 +8422,73 @@
       "stars": 32,
       "date_found": "2026-12-30",
       "seq": 631
+    },
+    {
+      "id": "wet-pixels-20261231",
+      "repo": "DeadInternetStudios/wet-pixels",
+      "name": "wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 2892,
+      "date_found": "2026-12-31",
+      "seq": 632
+    },
+    {
+      "id": "Trapman-20261231",
+      "repo": "colombo-77/Trapman",
+      "name": "Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 1014,
+      "date_found": "2026-12-31",
+      "seq": 633
+    },
+    {
+      "id": "shrooms.md-20261231",
+      "repo": "xraymemory/shrooms.md",
+      "name": "shrooms.md",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "description": "LOG IN, TURN ON, FREAK OUT",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 748,
+      "date_found": "2026-12-31",
+      "seq": 634
+    },
+    {
+      "id": "elemental-agent-skills-20261231",
+      "repo": "frankchu91/elemental-agent-skills",
+      "name": "elemental-agent-skills",
+      "url": "https://github.com/frankchu91/elemental-agent-skills",
+      "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research \u2014 one closed loop for autonomous agents. Claude Code / Codex compatible.",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 272,
+      "date_found": "2026-12-31",
+      "seq": 635
+    },
+    {
+      "id": "Atelier-Canvas-20261231",
+      "repo": "zhengxinlan1995-code/Atelier-Canvas",
+      "name": "Atelier-Canvas",
+      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "description": "Atelier Canvas \u2014 AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) \u00b7 \u5b88\u62a4\u8bbe\u8ba1\u5e08\u7684\u809d\u548c\u94b1\u5305",
+      "tags": [
+        "video-motion"
+      ],
+      "stars": 156,
+      "date_found": "2026-12-31",
+      "seq": 636
     }
   ]
 }
