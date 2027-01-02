@@ -82,7 +82,7 @@
       ]
     }
   ],
-  "next_seq": 641,
+  "next_seq": 644,
   "entries": [
     {
       "id": "genart-skill-20260831",
@@ -8542,6 +8542,46 @@
       "stars": 120,
       "date_found": "2027-01-01",
       "seq": 640
+    },
+    {
+      "id": "awesome-free-ai-apis-20270102",
+      "repo": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "name": "awesome-free-ai-apis",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator \u2014 by @AlStack",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 381,
+      "date_found": "2027-01-02",
+      "seq": 641
+    },
+    {
+      "id": "crayon-humans-20270102",
+      "repo": "hyp3rclaw/crayon-humans",
+      "name": "crayon-humans",
+      "url": "https://github.com/hyp3rclaw/crayon-humans",
+      "description": "Open-source 3D character creator & animation editor in the browser \u2014 zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blende",
+      "tags": [
+        "ai-agents",
+        "agent-practice"
+      ],
+      "stars": 299,
+      "date_found": "2027-01-02",
+      "seq": 642
+    },
+    {
+      "id": "MatDuet-20270102",
+      "repo": "iamNCJ/MatDuet",
+      "name": "MatDuet",
+      "url": "https://github.com/iamNCJ/MatDuet",
+      "description": "Official Code Release for [ICLR 2027] MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "tags": [
+        "ai-agents"
+      ],
+      "stars": 121,
+      "date_found": "2027-01-02",
+      "seq": 643
     }
   ]
 }
